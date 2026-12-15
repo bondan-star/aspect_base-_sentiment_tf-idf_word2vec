@@ -1,0 +1,10 @@
+RINGKASAN OTOMATIS HASIL PENELITIAN
+============================================================
+Total ulasan     : 41,461
+Model terbaik    : TF-IDF + SVM (Acc=0.6462, F1=0.6531)
+TF-IDF + SVM     : F1=0.6531, fitur=5,000
+Word2Vec + SVM   : F1=0.6530, fitur=100
+Aspek terbanyak  : Lainnya (29.28%)
+Sentimen         : Positif 52.2% | Netral 7.2% | Negatif 40.6%
+Implikasi        : aspek dengan sentimen negatif tinggi jadi prioritas perbaikan layanan mobile banking.
+============================================================
